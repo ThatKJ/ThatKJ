@@ -1,0 +1,25 @@
+<svg width="860" height="148" viewBox="0 0 860 148" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kirtan (ThatKJ) — Open-Source Contributor and ML Systems Developer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.7"/>
+    </pattern>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#7EE787"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="147" rx="12" fill="url(#bg-dark)" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="859" height="147" rx="12" fill="url(#grid-dark)" opacity="0.55"/>
+  <rect x="36" y="34" width="44" height="3" rx="1.5" fill="url(#accent-dark)"/>
+  <text x="36" y="76" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Kirtan</text>
+  <text x="148" y="76" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="400">@ThatKJ</text>
+  <text x="36" y="108" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Open-source contributor building static-analysis fixes, developer tooling &amp; reproducible ML research.</text>
+  <rect x="650" y="42" width="174" height="64" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <text x="668" y="68" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600">52 MERGED PRs</text>
+  <text x="668" y="88" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">15 external repos</text>
+  <text x="668" y="101" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Checkstyle · ML4SCI</text>
+</svg>
