@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update live merged-PR metrics in README.md and hero SVGs."""
+"""Update live merged-PR and WorldQuant aggregate metrics in README.md and hero SVGs."""
 
 from __future__ import annotations
 
@@ -19,6 +19,7 @@ TRACKED_REPOS = [
     "sympy/sympy",
     "zulip/zulip",
 ]
+ALLOWED_WQ_KEYS = {"active_alphas", "by_region", "completed_simulations", "source", "updated_at"}
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -52,6 +53,21 @@ def count_external_merged() -> tuple[int, int]:
     return total, len(repos)
 
 
+def load_wq_stats() -> dict | None:
+    path = ROOT / "data" / "wq-stats.json"
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text(encoding="utf-8"))
+    extra = set(data.keys()) - ALLOWED_WQ_KEYS
+    if extra:
+        raise RuntimeError(f"Unexpected keys in wq-stats.json: {sorted(extra)}")
+    return data
+
+
+def format_short_sims(n: int) -> str:
+    return f"{n / 1000:.1f}k" if n >= 1000 else str(n)
+
+
 def replace_once(text: str, pattern: str, replacement: str, label: str) -> str:
     updated, count = re.subn(pattern, replacement, text, count=1)
     if count != 1:
@@ -62,10 +78,13 @@ def replace_once(text: str, pattern: str, replacement: str, label: str) -> str:
 def main() -> int:
     total_prs, total_repos = count_external_merged()
     repo_counts = {repo: count_merged(repo) for repo in TRACKED_REPOS}
+    wq = load_wq_stats()
 
     print(f"Total external merged PRs: {total_prs} across {total_repos} repos")
     for repo, count in repo_counts.items():
         print(f"  {repo}: {count}")
+    if wq:
+        print(f"WorldQuant BRAIN: {wq['active_alphas']} active alphas, {wq['completed_simulations']} sims")
 
     readme_path = ROOT / "README.md"
     readme = readme_path.read_text(encoding="utf-8")
@@ -83,13 +102,36 @@ def main() -> int:
             rf"\g<1>{count}\g<2>",
             f"README count for {repo}",
         )
+    if wq:
+        active = int(wq["active_alphas"])
+        sims = int(wq["completed_simulations"])
+        regions = " · ".join(
+            f"`{r}` {c}" for r, c in sorted(wq["by_region"].items(), key=lambda kv: (-kv[1], kv[0]))
+        )
+        readme = replace_once(
+            readme,
+            r"WQ%20BRAIN-\d+%20active%20alphas",
+            f"WQ%20BRAIN-{active}%20active%20alphas",
+            "README WQ badge",
+        )
+        readme = replace_once(
+            readme,
+            r"\| \*\*WorldQuant BRAIN\*\* \| \*\*\d+\*\* \| \*\*[\d,]+\*\* \| [^\n]+ \|",
+            f"| **WorldQuant BRAIN** | **{active}** | **{sims:,}** | {regions} |",
+            "README WQ table row",
+        )
     readme_path.write_text(readme, encoding="utf-8")
 
-    for svg_name in ("assets/hero-dark.svg", "assets/hero-light.svg"):
+    for svg_name in ("assets/hero-dark-v2.svg", "assets/hero-light-v2.svg"):
         svg_path = ROOT / svg_name
         svg = svg_path.read_text(encoding="utf-8")
         svg = replace_once(svg, r"\d+ MERGED PRs", f"{total_prs} MERGED PRs", f"{svg_name} PR count")
         svg = replace_once(svg, r"\d+ external repos", f"{total_repos} external repos", f"{svg_name} repo count")
+        if wq:
+            active = int(wq["active_alphas"])
+            sims_short = format_short_sims(int(wq["completed_simulations"]))
+            svg = replace_once(svg, r"\d+ ACTIVE ALPHAS", f"{active} ACTIVE ALPHAS", f"{svg_name} alpha count")
+            svg = replace_once(svg, r"[\d.]+k? simulations · WQ", f"{sims_short} simulations · WQ", f"{svg_name} sim count")
         svg_path.write_text(svg, encoding="utf-8")
 
     return 0

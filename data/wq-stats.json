@@ -1,0 +1,12 @@
+{
+  "active_alphas": 94,
+  "by_region": {
+    "ASI": 44,
+    "CHN": 33,
+    "USA": 15,
+    "IND": 2
+  },
+  "completed_simulations": 56386,
+  "source": "live_api",
+  "updated_at": "2026-12-25T13:28:39Z"
+}

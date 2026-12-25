@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Update merged PR metrics
+      - name: Update merged PR and WorldQuant aggregate metrics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_profile.py
@@ -34,6 +34,6 @@ jobs:
           fi
           git config user.name "Kirtan"
           git config user.email "kirtan12007@gmail.com"
-          git add README.md assets/hero-dark.svg assets/hero-light.svg
-          git commit -m "Update weekly profile PR stats"
+          git add README.md assets/hero-dark-v2.svg assets/hero-light-v2.svg data/wq-stats.json
+          git commit -m "Update weekly profile PR and WQ stats"
           git push

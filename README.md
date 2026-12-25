@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Kirtan (@ThatKJ) — Open-source contributor building static-analysis fixes, developer tools & reproducible ML." src="./assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-v2.svg">
+  <img alt="Kirtan (@ThatKJ) — Open-source contributor building static-analysis fixes, developer tools, ML & quant research." src="./assets/hero-light-v2.svg" width="100%">
 </picture>
 
 <p align="left">
@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/kirtan-joshi-cse/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kirtan--joshi--cse-27272A?style=flat-square&logo=linkedin&logoColor=FAFAFA"/></a>
   <a href="mailto:kirtan120007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kirtan120007%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA"/></a>
   <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ+-user%3AThatKJ"><img alt="Merged PRs" src="https://img.shields.io/badge/Merged%20PRs-52%20across%2015%20repos-27272A?style=flat-square&logo=git&logoColor=FAFAFA"/></a>
+  <a href="#quantitative-research"><img alt="WorldQuant BRAIN" src="https://img.shields.io/badge/WQ%20BRAIN-94%20active%20alphas-18181B?style=flat-square&logo=chartdotjs&logoColor=FAFAFA"/></a>
 </p>
 
 CS student in **India** shipping production pull requests in **Python**, **Java**, **C++**, and **TypeScript**. I focus on correctness bugs, reproducible ML benchmarks, and local-first developer tools.
@@ -24,6 +25,16 @@ CS student in **India** shipping production pull requests in **Python**, **Java*
 | **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[3](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Core shape inference & validation fixes: `CumSum` (`#39175`), `Col2Im` (`#39842`), `ReverseSequence` (`#39852`) |
 | **[sympy/sympy](https://github.com/sympy/sympy/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[2](https://github.com/sympy/sympy/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Code printers: `SymPyPrinter` spacing (`#31203`) and JS `NaN` codegen (`#31195`) |
 | **[zulip/zulip](https://github.com/zulip/zulip/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[1](https://github.com/zulip/zulip/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Test suite cleanup (`#40707`) |
+
+---
+
+### Quantitative Research
+
+| Platform | Active Alphas | Completed Simulations | Regions |
+|---|---:|---:|---|
+| **WorldQuant BRAIN** | **94** | **56,386** | `ASI` 44 · `CHN` 33 · `USA` 15 · `IND` 2 |
+
+<sub>Aggregate counts only — synced weekly via live API check. No formulas, alpha IDs, or proprietary metrics are stored publicly.</sub>
 
 ---
 
