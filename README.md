@@ -5,10 +5,10 @@
 </picture>
 
 <p align="left">
-  <a href="https://thatkirtan.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-thatkirtan.tech-111827?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/kirtan-joshi-cse/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kirtan--joshi--cse-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:kirtan120007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kirtan120007%40gmail.com-1F2328?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ+-user%3AThatKJ"><img alt="Merged PRs" src="https://img.shields.io/badge/Merged%20PRs-52%20across%2015%20repos-1A7F37?style=flat-square&logo=git&logoColor=white"/></a>
+  <a href="https://thatkirtan.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-thatkirtan.tech-18181B?style=flat-square&logo=googlechrome&logoColor=FAFAFA"/></a>
+  <a href="https://www.linkedin.com/in/kirtan-joshi-cse/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kirtan--joshi--cse-27272A?style=flat-square&logo=linkedin&logoColor=FAFAFA"/></a>
+  <a href="mailto:kirtan120007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kirtan120007%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ+-user%3AThatKJ"><img alt="Merged PRs" src="https://img.shields.io/badge/Merged%20PRs-52%20across%2015%20repos-27272A?style=flat-square&logo=git&logoColor=FAFAFA"/></a>
 </p>
 
 CS student in **India** shipping production pull requests in **Python**, **Java**, **C++**, and **TypeScript**. I focus on correctness bugs, reproducible ML benchmarks, and local-first developer tools.
