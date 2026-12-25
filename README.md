@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Kirtan (@ThatKJ) — Open-source contributor building static-analysis fixes, developer tooling & reproducible ML research." src="./assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Kirtan (@ThatKJ) — Open-source contributor building static-analysis fixes, developer tools & reproducible ML." src="./assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="left">
