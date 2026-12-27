@@ -8,7 +8,7 @@
   <a href="https://thatkirtan.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-thatkirtan.tech-18181B?style=flat-square&logo=googlechrome&logoColor=FAFAFA"/></a>
   <a href="https://www.linkedin.com/in/kirtan-joshi-cse/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kirtan--joshi--cse-27272A?style=flat-square&logo=linkedin&logoColor=FAFAFA"/></a>
   <a href="mailto:kirtan120007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kirtan120007%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=FAFAFA"/></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ+-user%3AThatKJ"><img alt="Merged PRs" src="https://img.shields.io/badge/Merged%20PRs-52%20across%2015%20repos-27272A?style=flat-square&logo=git&logoColor=FAFAFA"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ+-user%3AThatKJ"><img alt="Merged PRs" src="https://img.shields.io/badge/Merged%20PRs-46%20across%2014%20repos-27272A?style=flat-square&logo=git&logoColor=FAFAFA"/></a>
   <a href="#quantitative-research"><img alt="WorldQuant BRAIN" src="https://img.shields.io/badge/WQ%20BRAIN-94%20active%20alphas-18181B?style=flat-square&logo=chartdotjs&logoColor=FAFAFA"/></a>
 </p>
 
@@ -20,7 +20,7 @@ CS student in **India** shipping production pull requests in **Python**, **Java*
 
 | Repository | Merged PRs | What I Shipped |
 |---|---:|---|
-| **[checkstyle/checkstyle](https://github.com/checkstyle/checkstyle/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[16](https://github.com/checkstyle/checkstyle/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Website dark mode (`#22794`), `XmlMeta` test coverage, CI/shellcheck fixes, AST check fixes, and peer PR reviews |
+| **[checkstyle/checkstyle](https://github.com/checkstyle/checkstyle/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[17](https://github.com/checkstyle/checkstyle/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Website dark mode (`#22794`), `XmlMeta` test coverage, CI/shellcheck fixes, AST check fixes, and peer PR reviews |
 | **[ML4SCI/DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[8](https://github.com/ML4SCI/DeepLense-AI-Scientist/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | End-to-end Model I distribution-shift benchmark: paired controls (`#437`), eval pipeline (`#509`), noise/PSF shifts (`#624`), cross-architecture eval (`#833`), holdout seed namespaces (`#896`) |
 | **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[3](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Core shape inference & validation fixes: `CumSum` (`#39175`), `Col2Im` (`#39842`), `ReverseSequence` (`#39852`) |
 | **[sympy/sympy](https://github.com/sympy/sympy/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | **[2](https://github.com/sympy/sympy/pulls?q=is%3Apr+is%3Amerged+author%3AThatKJ)** | Code printers: `SymPyPrinter` spacing (`#31203`) and JS `NaN` codegen (`#31195`) |
